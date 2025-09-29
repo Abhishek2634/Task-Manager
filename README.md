@@ -1,9 +1,9 @@
-<h1 align="center">📝 MERN Stack Note Taking App ✨</h1>
+<h1 align="center">📝 MERN Stack Task Manager App ✨</h1>
 
 Highlights:
 
 - 🧱 Full-Stack App Built with the MERN Stack (MongoDB, Express, React, Node)
-- ✨ Create, Update, and Delete Notes with Title & Description
+- ✨ Create, Update, and Delete Tasks with Title & Description
 - 🛠️ Build and Test a Fully Functional REST API
 - ⚙️ Rate Limiting with Upstash Redis — a Real-World Concept Explained Simply
 - 🚀 Completely Responsive UI
